@@ -1,0 +1,15 @@
+# Core ML libraries
+numpy==1.24.3
+pandas==2.0.3
+scikit-learn==1.3.0
+joblib==1.3.2
+
+# Dataset
+datasets==2.14.4
+
+# Dashboard
+streamlit==1.26.0
+plotly==5.16.1
+
+# Additional dependencies
+pyarrow==13.0.0
